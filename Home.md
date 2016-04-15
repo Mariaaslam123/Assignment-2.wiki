@@ -160,3 +160,118 @@ public static void main(String[] args)
 
 }
 
+
+## sorting
+
+package sortaray;
+
+
+public class Sortaray {
+
+
+public int[] arr;
+
+
+public Sortaray(int[] x){
+
+
+this.arr=x;
+
+}
+
+
+public void display(){
+
+
+System.out.println("\n array ");
+
+
+for(int i=0;i<this.arr.length;i++)
+
+
+{
+
+
+    System.out.print(this.arr1[i] + "  ");
+
+
+}
+
+}
+
+
+public void sortaraymethd()
+
+
+{
+
+
+for(int i=0;i<arr.length;i++)
+
+
+{
+
+
+ for(int j=i+1;j<arr.length;j++)
+
+
+{
+
+
+    int temp;
+
+
+    if(arr[i]>arr[j])
+
+
+    {
+
+
+        temp=arr[i];
+
+
+        arr[i]=arr[j];
+
+
+        arr[j]=temp;
+
+
+    }
+
+
+}
+
+
+}
+
+}
+
+
+public static void main(String[] args) {
+
+
+int[] x={9,0,2,3,1,6,7,8,4,5};
+
+
+Sortaray sort=new Sortaray(x);
+
+
+System.out.println("\n array before sorting");
+
+
+sort.display();
+
+
+System.out.println("\n array after sorting");
+
+
+sort.sortaraymethd();
+
+
+sort.display();
+
+
+}
+
+
+}
